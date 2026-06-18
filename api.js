@@ -35,5 +35,13 @@ export function addStudentAPI(newStudentData) {
 }
 
 console.log("Initial DB State:", getStudentsAPI());
-addStudentAPI({ firstName: "Armin", lastName: "Arlert", email: "armin.arlert@example.com" });
+
+addStudentAPI(
+    { 
+        firstName: "Armin", 
+        lastName: "Arlert", 
+        email: "armin.arlert@example.com" 
+    }
+);
+
 console.log("Updated DB State:", getStudentsAPI());
