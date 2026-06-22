@@ -1,4 +1,4 @@
-import { getStudentsAPI, addStudentAPI} from "./api.js";
+import { getStudentsAPI, addStudentAPI, deleteStudentAPI} from "./api.js";
 
 //Fields
 let localStudents = [];
@@ -26,8 +26,25 @@ dataArray.forEach((student, index) => {
             <td>${student.firstName}</td>
             <td>${student.lastName}</td>
             <td>${student.email}</td>
-            `;            
+            <td>
+                <button class="deleteStudent" data-id="${student.id}">Delete</button>
+            </td>
+        `;
+        const deleteButton = row.querySelector("button");
+        deleteButton.addEventListener("click", () => {
+            deleteStudentAPI(student.id);
+            localStudents = getStudentsAPI();
+            renderStudents(localStudents);
+        });
         studentTableBody.appendChild(row);
+    });
+
+// Add Event Listener for form submission
+studentForm.addEventListener("submit", (event) => {
+    event.preventDefault(); // Prevent the default form submission behavior
+
+    const firstNameInput = document.getElementById("firstName").value.trim();
+    const lastNameInput = document.getElementById("lastName").value.trim();
     });
 };
 
