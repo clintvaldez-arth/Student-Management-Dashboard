@@ -1,18 +1,23 @@
 
 //Fields
 const mockStudentDb = [
-    {
-        id: 123456789,
-        firstName: "Eren",
-        lastName: "Yeager",
-        email: "eren.yeager@example.com"
-    },
-    {
-        id: 223456789,
-        firstName: "Mikasa",
-        lastName: "Ackerman",
-        email: "mikasa.ackerman@example.com"
-    }
+    // {
+    //     id: 123456789,
+    //     firstName: "Eren",
+    //     lastName: "Yeager",
+    //     email: "eren.yeager@example.com"
+    // },
+    // {
+    //     id: 223456789,
+    //     firstName: "Mikasa",
+    //     lastName: "Ackerman",
+    //     email: "mikasa.ackerman@example.com"
+    // },
+    // { 
+    //     firstName: "Armin", 
+    //     lastName: "Arlert", 
+    //     email: "armin.arlert@example.com" 
+    // }
 ];
 
 //Functions
@@ -36,12 +41,12 @@ export function addStudentAPI(newStudentData) {
 
 console.log("Initial DB State:", getStudentsAPI());
 
-addStudentAPI(
-    { 
-        firstName: "Armin", 
-        lastName: "Arlert", 
-        email: "armin.arlert@example.com" 
-    }
-);
+// addStudentAPI(
+//     { 
+//         firstName: "Armin", 
+//         lastName: "Arlert", 
+//         email: "armin.arlert@example.com" 
+//     }
+// );
 
 console.log("Updated DB State:", getStudentsAPI());
